@@ -1,0 +1,138 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+:root{
+    --background-color: hsl(30, 38%, 92%);
+    --primary-color:hsl(158, 36%, 37%);
+    --title-color: hsl(212, 21%, 14%);
+    --text-color: hsl(228, 12%, 48%);
+    --hover:hsl(158, 36%, 19%);
+}
+html{
+    background-color: var(--background-color);
+    font-family: "Montserrat", sans-serif;
+
+}
+.card{
+    background-color: #FFF;
+    display: flex;
+    gap:25px;
+    margin: 140px auto;
+    max-width: 550px;
+    border-radius: 10px;
+
+}
+.card .image-container img {
+    min-width: 250px;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 0 0 10px;
+}
+.card .main-content {
+    margin-top: 25px;
+    padding-right: 20px;
+    color: var(--text-color);
+}
+.card .main-content h5{
+    font-weight: 500;
+}
+.card .main-content h1{
+    font-family: 'Fraunces',sans-serif;
+    font-weight: 700;
+    margin-right: 20px;
+    line-height: 1;
+    color: var(--title-color);
+    padding: 20px 0px;
+}
+.card .main-content h2{
+     font-family: 'Fraunces',sans-serif;
+     padding: 20px  20px;
+     
+     color: var(--primary-color);
+}
+.card .main-content p{
+    padding: 18px 0px;
+    font-size: 14px;
+}
+.card .main-content h2 span{
+    font-size: 14px;
+    text-decoration: line-through;
+    color:var(--text-color);
+    margin-left: 20px;
+    font-weight: 500;
+}
+.card .main-content button{
+    background-color: var(--primary-color);
+    outline: none;
+    border: none;
+    width: 100%;
+    border-radius: 5px;
+    padding: 12px;
+    color: #FFF;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.card .main-content button img{
+    margin-right: 10px;
+    
+}
+.card .main-content button:hover{
+    background-color: var(--hover);
+}
+#text-green{
+    color: var(--primary-color);
+
+}
+@media (max-width:375px) {
+    html{
+        padding: 0 15px;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        margin: 20px auto;
+        min-width: 250px;
+
+    }
+    .card .image-container img{
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    }
+    .card .main-content {
+        margin-top: -10px;
+        padding: 0 20px 20px;
+    }
+    .card .main-content h5{
+        font-size: 12px;
+    }
+    .card .main-content h1{
+        margin-right: 0;
+        font-size: 26px;
+
+    }
+    .card .main-content p{
+        font-size: 14px;
+
+    }
+    .card .main-content h2 span{
+        font-size: 12px;
+    }
+
+
+    
+}
+
+
+
+
